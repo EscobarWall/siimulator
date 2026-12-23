@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" role="img" aria-labelledby="t d">
+<title id="t">Qué revisa cuando envías una factura</title>
+<desc id="d">Al subir un sobre de factura se revisa el esquema (si falla, STATUS 7), la firma (STATUS 8), la carátula (estado RCT) y el timbre y los montos de cada documento (documento rechazado). Si todo está bien, el envío queda EPR con los documentos aceptados.</desc>
+<defs><marker id="a" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 Z" fill="#7aa2f7"/></marker><marker id="r" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 Z" fill="#F4695E"/></marker><marker id="v" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 Z" fill="#4CAF50"/></marker></defs>
+<style>.m{opacity:0}.m,.g{animation-duration:12s;animation-iteration-count:infinite;animation-timing-function:linear}
+@keyframes k0{0%{opacity:0}2.5%{opacity:0}3.75%,12.5%{opacity:1}14.58%{opacity:0}100%{opacity:0}}
+@keyframes k1{0%,12.5%{stroke-dashoffset:0;opacity:0}12.92%{stroke-dashoffset:0;opacity:1}18.33%{stroke-dashoffset:-100;opacity:1}18.75%,100%{stroke-dashoffset:-100;opacity:0}}
+@keyframes k2{0%{opacity:0}20.83%{opacity:0}22.08%,30.83%{opacity:1}32.92%{opacity:0}100%{opacity:0}}
+@keyframes k3{0%,30.83%{stroke-dashoffset:0;opacity:0}31.25%{stroke-dashoffset:0;opacity:1}36.67%{stroke-dashoffset:-100;opacity:1}37.08%,100%{stroke-dashoffset:-100;opacity:0}}
+@keyframes k4{0%{opacity:0}39.17%{opacity:0}40.42%,49.17%{opacity:1}51.25%{opacity:0}100%{opacity:0}}
+@keyframes k5{0%,49.17%{stroke-dashoffset:0;opacity:0}49.58%{stroke-dashoffset:0;opacity:1}55%{stroke-dashoffset:-100;opacity:1}55.42%,100%{stroke-dashoffset:-100;opacity:0}}
+@keyframes k6{0%{opacity:0}57.5%{opacity:0}58.75%,67.5%{opacity:1}69.58%{opacity:0}100%{opacity:0}}
+@keyframes k7{0%,67.5%{stroke-dashoffset:0;opacity:0}67.92%{stroke-dashoffset:0;opacity:1}73.33%{stroke-dashoffset:-100;opacity:1}73.75%,100%{stroke-dashoffset:-100;opacity:0}}
+@keyframes k8{0%{opacity:0}74.17%{opacity:0}75.42%,91.67%{opacity:1}93.75%{opacity:0}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.m,.g{animation:none!important}}</style>
+<rect width="1000" height="420" rx="12" fill="#12122a"/>
+<text x="500" y="38" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#e8e8ff" text-anchor="middle" font-weight="bold">Qué revisa cuando envías una factura</text>
+<text x="500" y="64" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#aab2dc" text-anchor="middle">Cada revisión tiene su propia respuesta: así sabes en qué capa fallaste.</text>
+<rect x="30" y="110" width="184" height="96" rx="8" fill="#1e1e3f" stroke="#7aa2f7" stroke-width="2"/>
+<text x="122" y="148" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#e8e8ff" text-anchor="middle" font-weight="bold">Esquema</text>
+<text x="122" y="178" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#aab2dc" text-anchor="middle">el XML cumple el XSD</text>
+<path d="M122,208 V268" fill="none" stroke="#F4695E" stroke-width="2" marker-end="url(#r)"/>
+<text x="134" y="244" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#F4695E" text-anchor="start">falla</text>
+<rect x="42" y="270" width="160" height="40" rx="20" fill="#1e1e3f" stroke="#F4695E" stroke-width="2"/>
+<text x="122" y="295" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="14" fill="#e8e8ff" text-anchor="middle">STATUS 7</text>
+<path d="M216,158 H242" fill="none" stroke="#7aa2f7" stroke-width="2" marker-end="url(#a)"/>
+<rect class="m" style="animation-name:k0" x="30" y="110" width="184" height="96" rx="8" fill="#7aa2f7" fill-opacity=".10" stroke="#7aa2f7" stroke-width="3"/>
+<path class="m" style="animation-name:k1" d="M216,158 H238" pathLength="100" fill="none" stroke="#e8e8ff" stroke-width="11" stroke-linecap="round" stroke-dasharray="0 300"/>
+<rect x="244" y="110" width="184" height="96" rx="8" fill="#1e1e3f" stroke="#7aa2f7" stroke-width="2"/>
+<text x="336" y="148" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#e8e8ff" text-anchor="middle" font-weight="bold">Firma</text>
+<text x="336" y="178" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#aab2dc" text-anchor="middle">del sobre y de cada DTE</text>
+<path d="M336,208 V268" fill="none" stroke="#F4695E" stroke-width="2" marker-end="url(#r)"/>
+<text x="348" y="244" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#F4695E" text-anchor="start">falla</text>
+<rect x="256" y="270" width="160" height="40" rx="20" fill="#1e1e3f" stroke="#F4695E" stroke-width="2"/>
+<text x="336" y="295" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="14" fill="#e8e8ff" text-anchor="middle">STATUS 8</text>
+<path d="M430,158 H456" fill="none" stroke="#7aa2f7" stroke-width="2" marker-end="url(#a)"/>
+<rect class="m" style="animation-name:k2" x="244" y="110" width="184" height="96" rx="8" fill="#7aa2f7" fill-opacity=".10" stroke="#7aa2f7" stroke-width="3"/>
+<path class="m" style="animation-name:k3" d="M430,158 H452" pathLength="100" fill="none" stroke="#e8e8ff" stroke-width="11" stroke-linecap="round" stroke-dasharray="0 300"/>
+<rect x="458" y="110" width="184" height="96" rx="8" fill="#1e1e3f" stroke="#7aa2f7" stroke-width="2"/>
+<text x="550" y="148" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#e8e8ff" text-anchor="middle" font-weight="bold">Carátula</text>
+<text x="550" y="178" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#aab2dc" text-anchor="middle">los RUT coinciden</text>
+<path d="M550,208 V268" fill="none" stroke="#F4695E" stroke-width="2" marker-end="url(#r)"/>
+<text x="562" y="244" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#F4695E" text-anchor="start">falla</text>
+<rect x="470" y="270" width="160" height="40" rx="20" fill="#1e1e3f" stroke="#F4695E" stroke-width="2"/>
+<text x="550" y="295" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="14" fill="#e8e8ff" text-anchor="middle">RCT</text>
+<path d="M644,158 H670" fill="none" stroke="#7aa2f7" stroke-width="2" marker-end="url(#a)"/>
+<rect class="m" style="animation-name:k4" x="458" y="110" width="184" height="96" rx="8" fill="#7aa2f7" fill-opacity=".10" stroke="#7aa2f7" stroke-width="3"/>
+<path class="m" style="animation-name:k5" d="M644,158 H666" pathLength="100" fill="none" stroke="#e8e8ff" stroke-width="11" stroke-linecap="round" stroke-dasharray="0 300"/>
+<rect x="672" y="110" width="184" height="96" rx="8" fill="#1e1e3f" stroke="#7aa2f7" stroke-width="2"/>
+<text x="764" y="148" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#e8e8ff" text-anchor="middle" font-weight="bold">Timbre y montos</text>
+<text x="764" y="178" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#aab2dc" text-anchor="middle">FRMT, FRMA y totales</text>
+<path d="M764,208 V268" fill="none" stroke="#F4695E" stroke-width="2" marker-end="url(#r)"/>
+<text x="776" y="244" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#F4695E" text-anchor="start">falla</text>
+<rect x="684" y="270" width="160" height="40" rx="20" fill="#1e1e3f" stroke="#F4695E" stroke-width="2"/>
+<text x="764" y="295" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="14" fill="#e8e8ff" text-anchor="middle">DTE rechazado</text>
+<path d="M858,158 H884" fill="none" stroke="#7aa2f7" stroke-width="2" marker-end="url(#a)"/>
+<rect class="m" style="animation-name:k6" x="672" y="110" width="184" height="96" rx="8" fill="#7aa2f7" fill-opacity=".10" stroke="#7aa2f7" stroke-width="3"/>
+<path class="m" style="animation-name:k7" d="M858,158 H880" pathLength="100" fill="none" stroke="#e8e8ff" stroke-width="11" stroke-linecap="round" stroke-dasharray="0 300"/>
+<rect x="886" y="110" width="90" height="96" rx="8" fill="#1e1e3f" stroke="#4CAF50" stroke-width="2"/>
+<text x="931" y="152" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" fill="#4CAF50" text-anchor="middle" font-weight="bold">EPR</text>
+<text x="931" y="180" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#aab2dc" text-anchor="middle">aceptado</text>
+<rect class="m" style="animation-name:k8" x="886" y="110" width="90" height="96" rx="8" fill="#4CAF50" fill-opacity=".10" stroke="#4CAF50" stroke-width="3"/>
+<text x="500" y="352" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#aab2dc" text-anchor="middle">Un DTE rechazado no rechaza el envío: queda EPR y el documento se cuenta en RECHAZADOS.</text>
+<text x="500" y="382" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#aab2dc" text-anchor="middle">En boleta, un sobre mal formado o mal firmado responde HTTP 400.</text>
+</svg>

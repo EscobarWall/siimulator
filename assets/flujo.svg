@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400" role="img" aria-labelledby="t d">
+<title id="t">De la semilla al estado final</title>
+<desc id="d">Cinco pasos: pedir la semilla, que vale 2 minutos; firmarla con el certificado en tu equipo; canjearla por un token, que vale 60 minutos; enviar el sobre y recibir un track ID; y consultar el estado hasta que sea final. Mientras el envío esté en proceso (PRD), se consulta de nuevo.</desc>
+<defs><marker id="a" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 Z" fill="#7aa2f7"/></marker><marker id="r" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 Z" fill="#F4695E"/></marker><marker id="v" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 Z" fill="#4CAF50"/></marker></defs>
+<style>.m{opacity:0}.m,.g{animation-duration:12s;animation-iteration-count:infinite;animation-timing-function:linear}
+@keyframes k0{0%{opacity:0}0%{opacity:0}1.25%,10%{opacity:1}12.08%{opacity:0}100%{opacity:0}}
+@keyframes k1{0%,10%{stroke-dashoffset:0;opacity:0}10.42%{stroke-dashoffset:0;opacity:1}15.83%{stroke-dashoffset:-100;opacity:1}16.25%,100%{stroke-dashoffset:-100;opacity:0}}
+@keyframes k2{0%{opacity:0}16.67%{opacity:0}17.92%,26.67%{opacity:1}28.75%{opacity:0}100%{opacity:0}}
+@keyframes k3{0%,26.67%{stroke-dashoffset:0;opacity:0}27.08%{stroke-dashoffset:0;opacity:1}32.5%{stroke-dashoffset:-100;opacity:1}32.92%,100%{stroke-dashoffset:-100;opacity:0}}
+@keyframes k4{0%{opacity:0}33.33%{opacity:0}34.58%,43.33%{opacity:1}45.42%{opacity:0}100%{opacity:0}}
+@keyframes k5{0%,43.33%{stroke-dashoffset:0;opacity:0}43.75%{stroke-dashoffset:0;opacity:1}49.17%{stroke-dashoffset:-100;opacity:1}49.58%,100%{stroke-dashoffset:-100;opacity:0}}
+@keyframes k6{0%{opacity:0}50%{opacity:0}51.25%,60%{opacity:1}62.08%{opacity:0}100%{opacity:0}}
+@keyframes k7{0%,60%{stroke-dashoffset:0;opacity:0}60.42%{stroke-dashoffset:0;opacity:1}65.83%{stroke-dashoffset:-100;opacity:1}66.25%,100%{stroke-dashoffset:-100;opacity:0}}
+@keyframes k8{0%{opacity:0}66.67%{opacity:0}67.92%,73.33%{opacity:1}75.42%{opacity:0}85%{opacity:0}86.25%,95%{opacity:1}97.08%{opacity:0}100%{opacity:0}}
+@keyframes k9{0%,73.33%{stroke-dashoffset:0;opacity:0}73.75%{stroke-dashoffset:0;opacity:1}85%{stroke-dashoffset:-100;opacity:1}85.42%,100%{stroke-dashoffset:-100;opacity:0}}
+@media (prefers-reduced-motion:reduce){.m,.g{animation:none!important}}</style>
+<rect width="1000" height="400" rx="12" fill="#12122a"/>
+<text x="500" y="38" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#e8e8ff" text-anchor="middle" font-weight="bold">De la semilla al estado final</text>
+<text x="500" y="64" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#aab2dc" text-anchor="middle">Los mismos cinco pasos en factura (SOAP y upload) y en boleta (REST).</text>
+<rect x="30" y="100" width="164" height="146" rx="8" fill="#1e1e3f" stroke="#3d3d6e" stroke-width="2"/>
+<rect x="30" y="100" width="164" height="8" rx="4" fill="#FF9800"/>
+<text x="112" y="138" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#e8e8ff" text-anchor="middle" font-weight="bold">1 · Semilla</text>
+<text x="112" y="168" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#aab2dc" text-anchor="middle">el SII entrega</text>
+<text x="112" y="188" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#aab2dc" text-anchor="middle">un número único</text>
+<text x="112" y="224" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#e8e8ff" text-anchor="middle">vale 2 minutos</text>
+<path d="M196,173 H222" fill="none" stroke="#7aa2f7" stroke-width="2" marker-end="url(#a)"/>
+<rect x="224" y="100" width="164" height="146" rx="8" fill="#1e1e3f" stroke="#3d3d6e" stroke-width="2"/>
+<rect x="224" y="100" width="164" height="8" rx="4" fill="#A78BFA"/>
+<text x="306" y="138" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#e8e8ff" text-anchor="middle" font-weight="bold">2 · Firma</text>
+<text x="306" y="168" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#aab2dc" text-anchor="middle">tu core la firma</text>
+<text x="306" y="188" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#aab2dc" text-anchor="middle">con el certificado</text>
+<text x="306" y="224" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#e8e8ff" text-anchor="middle">en tu equipo</text>
+<path d="M390,173 H416" fill="none" stroke="#7aa2f7" stroke-width="2" marker-end="url(#a)"/>
+<rect x="418" y="100" width="164" height="146" rx="8" fill="#1e1e3f" stroke="#3d3d6e" stroke-width="2"/>
+<rect x="418" y="100" width="164" height="8" rx="4" fill="#FF9800"/>
+<text x="500" y="138" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#e8e8ff" text-anchor="middle" font-weight="bold">3 · Token</text>
+<text x="500" y="168" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#aab2dc" text-anchor="middle">canjeas la</text>
+<text x="500" y="188" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#aab2dc" text-anchor="middle">semilla firmada</text>
+<text x="500" y="224" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#e8e8ff" text-anchor="middle">vale 60 minutos</text>
+<path d="M584,173 H610" fill="none" stroke="#7aa2f7" stroke-width="2" marker-end="url(#a)"/>
+<rect x="612" y="100" width="164" height="146" rx="8" fill="#1e1e3f" stroke="#3d3d6e" stroke-width="2"/>
+<rect x="612" y="100" width="164" height="8" rx="4" fill="#FF9800"/>
+<text x="694" y="138" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#e8e8ff" text-anchor="middle" font-weight="bold">4 · Sobre</text>
+<text x="694" y="168" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#aab2dc" text-anchor="middle">envías los DTE</text>
+<text x="694" y="188" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#aab2dc" text-anchor="middle">timbrados y firmados</text>
+<text x="694" y="224" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#e8e8ff" text-anchor="middle">recibes un track ID</text>
+<path d="M778,173 H804" fill="none" stroke="#7aa2f7" stroke-width="2" marker-end="url(#a)"/>
+<rect x="806" y="100" width="164" height="146" rx="8" fill="#1e1e3f" stroke="#3d3d6e" stroke-width="2"/>
+<rect x="806" y="100" width="164" height="8" rx="4" fill="#FF9800"/>
+<text x="888" y="138" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#e8e8ff" text-anchor="middle" font-weight="bold">5 · Estado</text>
+<text x="888" y="168" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#aab2dc" text-anchor="middle">consultas con</text>
+<text x="888" y="188" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#aab2dc" text-anchor="middle">el track ID</text>
+<text x="888" y="224" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#e8e8ff" text-anchor="middle">hasta el final</text>
+
+<path d="M848,248 V300 H928 V250" fill="none" stroke="#7aa2f7" stroke-width="2" marker-end="url(#a)"/>
+<text x="834" y="296" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#aab2dc" text-anchor="end">PRD: sigue en proceso, consulta de nuevo</text>
+<rect class="m" style="animation-name:k0" x="30" y="100" width="164" height="146" rx="8" fill="#FF9800" fill-opacity=".10" stroke="#FF9800" stroke-width="3"/>
+<path class="m" style="animation-name:k1" d="M196,173 H218" pathLength="100" fill="none" stroke="#e8e8ff" stroke-width="11" stroke-linecap="round" stroke-dasharray="0 300"/>
+<rect class="m" style="animation-name:k2" x="224" y="100" width="164" height="146" rx="8" fill="#A78BFA" fill-opacity=".10" stroke="#A78BFA" stroke-width="3"/>
+<path class="m" style="animation-name:k3" d="M390,173 H412" pathLength="100" fill="none" stroke="#e8e8ff" stroke-width="11" stroke-linecap="round" stroke-dasharray="0 300"/>
+<rect class="m" style="animation-name:k4" x="418" y="100" width="164" height="146" rx="8" fill="#FF9800" fill-opacity=".10" stroke="#FF9800" stroke-width="3"/>
+<path class="m" style="animation-name:k5" d="M584,173 H606" pathLength="100" fill="none" stroke="#e8e8ff" stroke-width="11" stroke-linecap="round" stroke-dasharray="0 300"/>
+<rect class="m" style="animation-name:k6" x="612" y="100" width="164" height="146" rx="8" fill="#FF9800" fill-opacity=".10" stroke="#FF9800" stroke-width="3"/>
+<path class="m" style="animation-name:k7" d="M778,173 H800" pathLength="100" fill="none" stroke="#e8e8ff" stroke-width="11" stroke-linecap="round" stroke-dasharray="0 300"/>
+<rect class="m" style="animation-name:k8" x="806" y="100" width="164" height="146" rx="8" fill="#FF9800" fill-opacity=".10" stroke="#FF9800" stroke-width="3"/>
+<path class="m" style="animation-name:k9" d="M848,248 V300 H928 V254" pathLength="100" fill="none" stroke="#e8e8ff" stroke-width="11" stroke-linecap="round" stroke-dasharray="0 300"/>
+<rect x="30" y="346" width="16" height="8" rx="4" fill="#FF9800"/>
+<text x="56" y="355" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#aab2dc" text-anchor="start">llamada al Siimulator</text>
+<rect x="230" y="346" width="16" height="8" rx="4" fill="#A78BFA"/>
+<text x="256" y="355" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#aab2dc" text-anchor="start">solo en tu equipo: la clave privada no se envía</text>
+</svg>

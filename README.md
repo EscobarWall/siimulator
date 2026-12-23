@@ -11,6 +11,30 @@
 
 El Siimulator responde **como el SII**: las mismas rutas, los mismos formatos y los mismos estados. No reemplaza la certificación real ante el SII ni la garantiza.
 
+![Tu core usa las mismas rutas del SII; para probar apunta a siimulator.powerbeetech.cl con el certificado y los CAF del kit, y para certificar, a los hosts del SII](assets/como-funciona.svg)
+
+## Empezar
+
+1. Comprueba que llegas al servicio: pide una semilla, sin clave ni registro.
+
+   ```bash
+   curl https://siimulator.powerbeetech.cl/recursos/v1/boleta.electronica.semilla
+   ```
+
+   Responde un XML con `ESTADO` `00` y la `SEMILLA`.
+2. Descarga el kit de `22222222-2` (`DEMO_ACEPTA`) desde [Casos de prueba](https://developers.powerbeetech.cl/casos/): trae el certificado y los CAF.
+3. Cambia el host del SII por `siimulator.powerbeetech.cl` en tu core y sigue estos pasos:
+
+![Cinco pasos: pedir la semilla, firmarla en tu equipo, canjearla por un token, enviar el sobre y consultar el estado con el track ID hasta que sea final](assets/flujo.svg)
+
+El código de la semilla, la firma, el token y la consulta de estado está en Node.js, Python y C# en el [Protocolo del SII](https://developers.powerbeetech.cl/protocolo-sii/). El armado, el timbre y la firma del sobre los hace tu core.
+
+### Un ejemplo
+
+![Ejemplo con una factura: CrSeed y GetTokenFromSeed responden ESTADO 00, DTEUpload responde STATUS 0 con un TRACKID y QueryEstUp responde EPR con un documento aceptado](assets/ejemplo.svg)
+
+La semilla se usa una sola vez: si la canjeas de nuevo, responde `ESTADO` `-3`, «NO Existe SEED».
+
 ## Cambian los hosts, no las rutas
 
 | Uso | SII (certificación) | Siimulator |
@@ -26,6 +50,8 @@ La tabla completa, con producción, está en la [documentación](https://develop
 ## Qué valida
 
 Como el SII: la firma de la semilla, el esquema (XSD) y la firma del sobre y de cada DTE, el timbre (`FRMT` del documento y `FRMA` del CAF), los montos y que el RUT del envío coincida con el del certificado y el de la carátula. Responde con los mismos estados y códigos (`EPR`, `RSC`, `RFR`, `RCT`, `RCH`, `LOK`…). Un rechazo se indica pero no se explica cuando el SII tampoco lo explica.
+
+![Al enviar una factura se revisa el esquema (STATUS 7 si falla), la firma (STATUS 8), la carátula (RCT) y el timbre y los montos (documento rechazado); si todo está bien, el envío queda EPR](assets/validaciones.svg)
 
 ## RUT de prueba
 

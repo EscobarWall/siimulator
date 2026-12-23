@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430" role="img" aria-labelledby="t d">
+<title id="t">Cambian los hosts, no las rutas</title>
+<desc id="d">Tu core usa las mismas rutas del SII: CrSeed, GetTokenFromSeed, DTEUpload y QueryEstUp. Con el host siimulator.powerbeetech.cl llegan al Siimulator, con certificado y CAF de prueba; con los hosts del SII llegan al SII, con certificado y CAF reales.</desc>
+<defs><marker id="a" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 Z" fill="#7aa2f7"/></marker><marker id="r" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 Z" fill="#F4695E"/></marker><marker id="v" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 Z" fill="#4CAF50"/></marker></defs>
+<style>.m{opacity:0}.m,.g{animation-duration:10s;animation-iteration-count:infinite;animation-timing-function:linear}
+@keyframes k0{0%,6%{stroke-dashoffset:0;opacity:0}6.5%{stroke-dashoffset:0;opacity:1}20%{stroke-dashoffset:-100;opacity:1}20.5%,100%{stroke-dashoffset:-100;opacity:0}}
+@keyframes k1{0%{opacity:0}20%{opacity:0}21.5%,30%{opacity:1}32.5%{opacity:0}100%{opacity:0}}
+@keyframes k2{0%,30%{stroke-dashoffset:0;opacity:0}30.5%{stroke-dashoffset:0;opacity:1}44%{stroke-dashoffset:-100;opacity:1}44.5%,100%{stroke-dashoffset:-100;opacity:0}}
+@keyframes k3{0%{opacity:0}44%{opacity:0}45.5%,54%{opacity:1}56.5%{opacity:0}100%{opacity:0}}
+@keyframes k4{0%,58%{stroke-dashoffset:0;opacity:0}58.5%{stroke-dashoffset:0;opacity:1}72%{stroke-dashoffset:-100;opacity:1}72.5%,100%{stroke-dashoffset:-100;opacity:0}}
+@keyframes k5{0%{opacity:0}72%{opacity:0}73.5%,80%{opacity:1}82.5%{opacity:0}100%{opacity:0}}
+@keyframes k6{0%,80%{stroke-dashoffset:0;opacity:0}80.5%{stroke-dashoffset:0;opacity:1}94%{stroke-dashoffset:-100;opacity:1}94.5%,100%{stroke-dashoffset:-100;opacity:0}}
+@media (prefers-reduced-motion:reduce){.m,.g{animation:none!important}}</style>
+<rect width="1000" height="430" rx="12" fill="#12122a"/>
+<text x="500" y="38" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#e8e8ff" text-anchor="middle" font-weight="bold">Cambian los hosts, no las rutas</text>
+<text x="500" y="64" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#aab2dc" text-anchor="middle">Tu core llama igual que al SII; para probar, solo apuntas a otro host.</text>
+<rect x="30" y="110" width="340" height="250" rx="8" fill="#1e1e3f" stroke="#A78BFA" stroke-width="2"/>
+<rect x="30" y="110" width="340" height="8" rx="4" fill="#A78BFA"/>
+<text x="200" y="150" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#e8e8ff" text-anchor="middle" font-weight="bold">Tu core de facturación</text>
+<text x="50" y="190" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="14" fill="#7aa2f7" text-anchor="start">/DTEWS/CrSeed.jws</text>
+<text x="350" y="190" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#aab2dc" text-anchor="end">semilla</text>
+<text x="50" y="222" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="14" fill="#7aa2f7" text-anchor="start">/DTEWS/GetTokenFromSeed.jws</text>
+<text x="350" y="222" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#aab2dc" text-anchor="end">token</text>
+<text x="50" y="254" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="14" fill="#7aa2f7" text-anchor="start">/cgi_dte/UPL/DTEUpload</text>
+<text x="350" y="254" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#aab2dc" text-anchor="end">envío</text>
+<text x="50" y="286" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="14" fill="#7aa2f7" text-anchor="start">/DTEWS/QueryEstUp.jws</text>
+<text x="350" y="286" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#aab2dc" text-anchor="end">estado</text>
+<text x="200" y="336" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#aab2dc" text-anchor="middle">y las rutas REST de boleta</text>
+<path d="M372,190 H588" fill="none" stroke="#4CAF50" stroke-width="2" marker-end="url(#v)"/>
+<text x="480" y="178" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#e8e8ff" text-anchor="middle">para probar</text>
+<path d="M372,300 H588" fill="none" stroke="#7aa2f7" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<text x="480" y="288" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#aab2dc" text-anchor="middle">cuando certificas</text>
+<rect x="590" y="110" width="380" height="116" rx="8" fill="#1e1e3f" stroke="#4CAF50" stroke-width="2"/>
+<text x="780" y="142" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#e8e8ff" text-anchor="middle" font-weight="bold">Siimulator</text>
+<text x="780" y="168" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="15" fill="#7aa2f7" text-anchor="middle">siimulator.powerbeetech.cl</text>
+<text x="780" y="202" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#aab2dc" text-anchor="middle">certificado y CAF del kit, sin registro</text>
+<rect x="590" y="244" width="380" height="116" rx="8" fill="none" stroke="#3d3d6e" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="780" y="276" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#e8e8ff" text-anchor="middle" font-weight="bold">SII</text>
+<text x="780" y="302" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="15" fill="#aab2dc" text-anchor="middle">maullin.sii.cl</text>
+<text x="780" y="336" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#aab2dc" text-anchor="middle">certificado de un PSC y CAF del SII</text>
+<path class="m" style="animation-name:k0" d="M380,190 H578" pathLength="100" fill="none" stroke="#e8e8ff" stroke-width="11" stroke-linecap="round" stroke-dasharray="0 300"/>
+<rect class="m" style="animation-name:k1" x="590" y="110" width="380" height="116" rx="8" fill="#4CAF50" fill-opacity=".10" stroke="#4CAF50" stroke-width="3"/>
+<path class="m" style="animation-name:k2" d="M578,190 H380" pathLength="100" fill="none" stroke="#4CAF50" stroke-width="11" stroke-linecap="round" stroke-dasharray="0 300"/>
+<rect class="m" style="animation-name:k3" x="30" y="110" width="340" height="250" rx="8" fill="#A78BFA" fill-opacity=".10" stroke="#A78BFA" stroke-width="3"/>
+<path class="m" style="animation-name:k4" d="M380,190 H578" pathLength="100" fill="none" stroke="#e8e8ff" stroke-width="11" stroke-linecap="round" stroke-dasharray="0 300"/>
+<rect class="m" style="animation-name:k5" x="590" y="110" width="380" height="116" rx="8" fill="#4CAF50" fill-opacity=".10" stroke="#4CAF50" stroke-width="3"/>
+<path class="m" style="animation-name:k6" d="M578,190 H380" pathLength="100" fill="none" stroke="#4CAF50" stroke-width="11" stroke-linecap="round" stroke-dasharray="0 300"/>
+<text x="500" y="402" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#aab2dc" text-anchor="middle">Probar aquí no reemplaza la certificación ante el SII ni la garantiza.</text>
+</svg>

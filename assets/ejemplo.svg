@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500" role="img" aria-labelledby="t d">
+<title id="t">Una factura de prueba, de punta a punta</title>
+<desc id="d">Con el kit de 22222222-2: CrSeed entrega una semilla con ESTADO 00; GetTokenFromSeed entrega el token con ESTADO 00; DTEUpload responde STATUS 0 y TRACKID 100364568; QueryEstUp responde EPR con 1 aceptado, 0 rechazados y 0 con reparos.</desc>
+<defs><marker id="a" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 Z" fill="#7aa2f7"/></marker><marker id="r" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 Z" fill="#F4695E"/></marker><marker id="v" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 Z" fill="#4CAF50"/></marker></defs>
+<style>.m{opacity:0}.m,.g{animation-duration:14s;animation-iteration-count:infinite;animation-timing-function:linear}
+@keyframes k0{0%,8.57%{opacity:.12}11.43%,97%{opacity:1}100%{opacity:.12}}
+@keyframes k1{0%,22.86%{opacity:.12}25.71%,97%{opacity:1}100%{opacity:.12}}
+@keyframes k2{0%,37.14%{opacity:.12}40%,97%{opacity:1}100%{opacity:.12}}
+@media (prefers-reduced-motion:reduce){.m,.g{animation:none!important}}</style>
+<rect width="1000" height="500" rx="12" fill="#12122a"/>
+<text x="500" y="38" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#e8e8ff" text-anchor="middle" font-weight="bold">Una factura de prueba, de punta a punta</text>
+<text x="500" y="64" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#aab2dc" text-anchor="middle">Ejecución real contra el Siimulator con el kit de 22222222-2, resumida.</text>
+<rect x="24" y="88" width="952" height="388" rx="10" fill="#0d0d20" stroke="#3d3d6e" stroke-width="2"/>
+<rect x="40" y="108" width="4" height="56" rx="2" fill="#FF9800"/>
+<text x="60" y="127" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="15" fill="#7aa2f7" text-anchor="start">CrSeed.jws</text>
+<text x="60" y="154" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="15" fill="#e8e8ff" text-anchor="start">ESTADO 00 · SEMILLA …</text>
+<text x="940" y="127" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#aab2dc" text-anchor="end">pides la semilla</text>
+<g class="g" style="animation-name:k0">
+<rect x="40" y="186" width="4" height="56" rx="2" fill="#A78BFA"/>
+<text x="60" y="205" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="15" fill="#7aa2f7" text-anchor="start">GetTokenFromSeed.jws</text>
+<text x="60" y="232" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="15" fill="#e8e8ff" text-anchor="start">ESTADO 00 · TOKEN …</text>
+<text x="940" y="205" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#aab2dc" text-anchor="end">la firmas y la canjeas</text>
+</g>
+<g class="g" style="animation-name:k1">
+<rect x="40" y="264" width="4" height="56" rx="2" fill="#FF9800"/>
+<text x="60" y="283" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="15" fill="#7aa2f7" text-anchor="start">DTEUpload</text>
+<text x="60" y="310" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="15" fill="#e8e8ff" text-anchor="start">STATUS 0 · TRACKID 100364568</text>
+<text x="940" y="283" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#aab2dc" text-anchor="end">envías el sobre</text>
+</g>
+<g class="g" style="animation-name:k2">
+<rect x="40" y="342" width="4" height="112" rx="2" fill="#4CAF50"/>
+<text x="60" y="361" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="15" fill="#7aa2f7" text-anchor="start">QueryEstUp.jws</text>
+<text x="60" y="388" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="15" fill="#e8e8ff" text-anchor="start">ESTADO EPR</text>
+<text x="940" y="361" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#aab2dc" text-anchor="end">envío procesado</text>
+<rect x="60" y="402" width="168" height="50" rx="8" fill="#1e1e3f" stroke="#3d3d6e" stroke-width="2"/>
+<text x="76" y="433" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#aab2dc" text-anchor="start">Aceptados</text>
+<text x="212" y="433" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#4CAF50" text-anchor="end" font-weight="bold">1</text>
+<rect x="244" y="402" width="168" height="50" rx="8" fill="#1e1e3f" stroke="#3d3d6e" stroke-width="2"/>
+<text x="260" y="433" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#aab2dc" text-anchor="start">Rechazados</text>
+<text x="396" y="433" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#aab2dc" text-anchor="end" font-weight="bold">0</text>
+<rect x="428" y="402" width="168" height="50" rx="8" fill="#1e1e3f" stroke="#3d3d6e" stroke-width="2"/>
+<text x="444" y="433" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#aab2dc" text-anchor="start">Con reparos</text>
+<text x="580" y="433" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#aab2dc" text-anchor="end" font-weight="bold">0</text>
+</g>
+</svg>
